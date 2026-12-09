@@ -1,0 +1,9 @@
+pandas
+matplotlib
+geopandas
+mapclassify
+folium
+networkx
+python-louvain
+plotly
+jupyter
