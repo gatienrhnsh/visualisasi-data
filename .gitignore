@@ -1,0 +1,17 @@
+# Dataset (unduh dari sumber aslinya)
+*.csv
+*.zip
+*.geojson
+geojson/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
